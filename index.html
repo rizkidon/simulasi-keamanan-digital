@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <title>KLAIM BONUSMU SEKARANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="danger-overlay" id="dangerOverlay"></div>
+
+    <div class="card">
+        <div class="tab active" id="tabForm">
+            <div class="logo">DIGIWALLET+</div>
+            <div class="subtitle">Program Bonus Pelajar</div>
+            <center><span class="badge">🎁 Bonus Rp500.000</span></center>
+
+            <form id="bonusForm" onsubmit="return submitForm(event)">
+                <input type="text" id="fullName" placeholder="Nama Lengkap" required />
+                <input type="text" id="phoneNumber" placeholder="Nomor HP" required />
+                <input type="password" id="password" placeholder="Kata Sandi Akun" required />
+                <button type="submit" class="submit-btn">KLAIM BONUS</button>
+            </form>
+            <p class="footer">Simulasi Edukasi Keamanan Siber</p>
+        </div>
+
+        <div class="tab" id="tabProses">
+            <div class="logo">Memproses Data...</div>
+            <div class="loader"></div>
+            <p class="status">⏳ Verifikasi akun sedang berlangsung</p>
+        </div>
+
+        <div class="tab" id="tabEdukasi">
+            <div class="logo">⚠️ SIMULASI PENIPUAN</div>
+            <p class="status success">Ini hanya demo untuk pembelajaran.</p>
+
+            <div class="leak-container" id="leakAnim">
+                <div class="database">💾</div>
+                <div class="leak-stream">
+                    <span>Nama Bocor!</span>
+                    <span>No HP Bocor!</span>
+                    <span>Password Dicuri!</span>
+                </div>
+            </div>
+
+            <div class="warningBox">
+                <b>Jika ini situs palsu:</b>
+                <ul class="checklist">
+                    <li>❌ Password bisa dicuri</li>
+                    <li>❌ Akun bisa dibajak</li>
+                    <li>❌ Saldo bisa habis</li>
+                </ul>
+                <p><b>Ingat!</b></p>
+                <ul class="checklist">
+                    <li>✅ Jangan isi password di link acak</li>
+                    <li>✅ Cek alamat situs (URL)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <button class="reset-btn" onclick="resetSimulasi()">🔄 Ulangi Simulasi</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
